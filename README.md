@@ -1,6 +1,9 @@
-# xxxx
+# Entropy bounds for QRNG
 
-*still need to update that with paper. Also will need to add names etc. Also add thesis for details on supp things.*
+This is the code accompagnying the paper *Practical semi-device-independent quantum random number generation
+with information leakage*. It contains all the code described below as well as experimental data used for the results
+in `/EXP_DATA`. 
+The code allows to compute:
 
 - asymptotic bounds on the **Shannon entropy** (BFF method) and on the **min-entropy** H_min (SDPs),
 - finite-size bounds on the **smooth min-entropy** with the **GEAT** (Generalized Entropy Accumulation Theorem).
@@ -10,6 +13,7 @@
 | Notebook | Content |
 |---|---|
 | `results_paper.ipynb` | Reproduces the figures and results of the paper: photon-number and BPSK encodings (ideal case, bad detector / source, noise model, block-size study, finite size, real data). |
+| `results.ipynb` | Additional results not present in the paper, originally presented in my Master thesis. It presents the time-bin encoding, the effect of adding an inconclusive zone in BPSK, and the new GraamBFF method. It is only experimental and for illustrative purpose and might not work as intended. |
 
 ## Installation
 
