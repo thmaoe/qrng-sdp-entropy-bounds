@@ -3,3 +3,8 @@ CodePaper/
 old/
 .vscode/
 .DS_Store
+EXP_DATA/counts5.csv
+EXP_DATA/counts6.csv
+EXP_DATA/.DS_Store
+EXP_DATA/conditional_probabilities.csv
+EXP_DATA/conditional_probabilities.xlsx
